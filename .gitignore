@@ -1,0 +1,17 @@
+# Dependencies (restored by `npm install` from package-lock.json)
+node_modules/
+
+# Build output (recreated by `npm run build`)
+dist/
+
+# Personal Claude Code settings (CLAUDE.md is shared and stays tracked)
+.claude/settings.local.json
+
+# Personal puzzle inputs: Advent of Code asks not to share them publicly.
+# The worked examples (sampledata.txt) stay tracked.
+src/*/challenges/*/data/data.txt
+
+# Editor / OS clutter
+*.log
+.DS_Store
+Thumbs.db

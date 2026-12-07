@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>AoC 2026 · Day 3</title>
+      <link rel="stylesheet" href="../../assets/styles.css" />
+   </head>
+   <body>
+      <main>
+         <header>
+            <p class="eyebrow"><a href="../../index.html">Advent of Code 2026</a></p>
+            <h1>Day 3: Foggy Forest</h1>
+            <p class="console-hint">Open the browser console (F12) to see the full output.</p>
+         </header>
+
+         <section class="story">
+            <h2>The Story</h2>
+            <p>
+               Summary in my own words &mdash; read the full puzzle on
+               <a href="https://adventofcode.com/2026/day/3">adventofcode.com</a>.
+            </p>
+            <p>
+               To tell whether a forest was planted by people, the Elves look for trees in regular
+               patterns. The input is a map with <code>#</code> for a tree and <code>.</code> for
+               open ground. Count every set of four trees that sit exactly on the corners of a
+               square.
+            </p>
+         </section>
+
+         <section class="example">
+            <h2>Example</h2>
+            <p>Some maps with the number of upright squares each one contains:</p>
+            <div class="grids">
+               <pre class="grid">#...#
+.....
+.....
+.....
+#...#</pre>
+               <pre class="grid">#.#.#
+.....
+#.#.#
+.....
+#.#.#</pre>
+               <pre class="grid">#####
+#####
+#####
+#####
+#####</pre>
+            </div>
+            <p>
+               From left to right: <code>1</code>, <code>5</code> (four small and one large) and
+               <code>30</code>.
+            </p>
+         </section>
+
+         <section class="part" id="part1">
+            <h2><span class="star">★</span> Part One</h2>
+            <p>
+               <em>How many upright squares (sides along the rows and columns) does the map
+               contain?</em>
+            </p>
+            <output class="result" id="part1-result">see console…</output>
+            <pre id="part1-steps"></pre>
+         </section>
+
+         <section class="part" id="part2">
+            <h2><span class="star">★</span> Part Two</h2>
+            <p>
+               Squares may now be tilted at any angle, as long as all four corners are trees.
+            </p>
+            <div class="grids">
+               <pre class="grid">.#...
+....#
+.....
+#....
+...#.</pre>
+               <pre class="grid">..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#..</pre>
+               <pre class="grid">#######
+#######
+#######
+#######
+#######
+#######
+#######</pre>
+            </div>
+            <p>
+               From left to right: <code>1</code>, <code>6</code> and <code>196</code>.
+            </p>
+            <p>
+               <em>How many squares does the map contain when tilted squares count too?</em>
+            </p>
+            <output class="result" id="part2-result">see console…</output>
+            <pre id="part2-steps"></pre>
+         </section>
+
+         <footer>compiled output loaded from <code>../../../dist/js/2026/challenges/challenge3/challenge3.js</code></footer>
+      </main>
+
+      <!-- Load your compiled JavaScript -->
+      <script type="module" src="../../../dist/js/2026/challenges/challenge3/challenge3.js"></script>
+   </body>
+</html>

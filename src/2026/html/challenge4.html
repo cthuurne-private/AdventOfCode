@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>AoC 2026 · Day 4</title>
+      <link rel="stylesheet" href="../../assets/styles.css" />
+   </head>
+   <body>
+      <main>
+         <header>
+            <p class="eyebrow"><a href="../../index.html">Advent of Code 2026</a></p>
+            <h1>Day 4: Perilous Pier</h1>
+            <p class="console-hint">Open the browser console (F12) to see the full output.</p>
+         </header>
+
+         <section class="story">
+            <h2>The Story</h2>
+            <p>
+               Summary in my own words &mdash; read the full puzzle on
+               <a href="https://adventofcode.com/2026/day/4">adventofcode.com</a>.
+            </p>
+            <p>
+               The container barcodes at the port are damaged and must be reprinted. Each input line
+               is one barcode made of the colours <code>r o y g b v</code>, with <code>?</code> where
+               a colour can't be read. The printer takes a short list of colours and repeats it until
+               the barcode is long enough, and you pay per colour in that list. At a <code>?</code>
+               any colour is fine.
+            </p>
+         </section>
+
+         <section class="example">
+            <h2>Example</h2>
+            <pre>rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???</pre>
+            <p>Shortest list of colours per barcode:</p>
+            <ul>
+               <li><code>rgbrgbrgbr</code> &rarr; <code>3</code> (<code>rgb</code>)</li>
+               <li><code>?rv</code> &rarr; <code>2</code> (<code>vr</code>)</li>
+               <li><code>o??v???y</code> &rarr; <code>5</code> (for example <code>ovyvo</code>)</li>
+               <li><code>??bg?v??</code> &rarr; <code>4</code> (for example <code>bvbg</code>)</li>
+               <li><code>??b?????</code> &rarr; <code>1</code> (<code>b</code>)</li>
+               <li><code>???</code> &rarr; <code>1</code> (any single colour)</li>
+            </ul>
+            <p>Total: <code>16</code>.</p>
+         </section>
+
+         <section class="part" id="part1">
+            <h2><span class="star">★</span> Part One</h2>
+            <p>
+               <em>What is the total length of the shortest colour lists over all barcodes?</em>
+            </p>
+            <output class="result" id="part1-result">see console…</output>
+            <pre id="part1-steps"></pre>
+         </section>
+
+         <section class="part" id="part2">
+            <h2><span class="star">★</span> Part Two</h2>
+            <p class="placeholder">Paste the Part Two question here.</p>
+            <output class="result" id="part2-result">see console…</output>
+            <pre id="part2-steps"></pre>
+         </section>
+
+         <footer>compiled output loaded from <code>../../../dist/js/2026/challenges/challenge4/challenge4.js</code></footer>
+      </main>
+
+      <!-- Load your compiled JavaScript -->
+      <script type="module" src="../../../dist/js/2026/challenges/challenge4/challenge4.js"></script>
+   </body>
+</html>

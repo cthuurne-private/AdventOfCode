@@ -1,0 +1,15 @@
+{
+  "name": "advent-of-code",
+  "version": "1.0.0",
+  "scripts": {
+    "tsc": "tsc --project src --watch",
+    "build": "tsc --project src",
+    "start": "live-server --open=src/index.html",
+    "new:challenge": "node scripts/new-challenge.mjs",
+    "index": "node scripts/build-index.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "live-server": "^1.2.2"
+  }
+}
